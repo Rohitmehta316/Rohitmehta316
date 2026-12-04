@@ -37,5 +37,5 @@
 ---
 
 ### Connect With Me
-- **LinkedIn:** [https://www.linkedin.com/in/rohit-mehta-946118224/]
+- **LinkedIn:** [https://www.linkedin.com/in/rohit-kumar-mehta-946118224/]
 - **Email:** rohitmehta88108@gmail.com
